@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 1 - Parque</title>
+    <link rel="stylesheet" href="css/styles.css">
+     <script src="js/script.js"></script>
+</head>
+<body>
+    <nav>
+        <h1>Taller 1 JS</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema1.html" class="active">1. Parque</a></li>
+            <li><a href="problema2.html">2. Empleados</a></li>
+            <li><a href="problema3.html">3. Pendiente</a></li>
+            <li><a href="problema4.html">4. Clima</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>1. Boletería Parque de Diversiones</h2>
+            <div class="card">
+                <label for="edadInput">Ingrese la edad del visitante:</label>
+                <input type="number" id="edadInput" placeholder="Ej: 10">
+               <button type="button" class="btn btn-primary" onclick="calcularEntrada('edadInput', 'resultado1')">Calcular Precio</button>
+                <p class="resultado" id="resultado1"></p>
+            </div>
+        </section>
+    </main>
+
+   
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 3 - Pendiente</title>
+   <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js"></script>
+   
+</head>
+<body>
+    <nav>
+        <h1>Taller 1 JS</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema1.html">1. Parque</a></li>
+            <li><a href="problema2.html">2. Empleados</a></li>
+            <li><a href="problema3.html" class="active">3. Pendiente</a></li> <li><a href="problema4.html">4. Clima</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>3. Calculadora de Pendiente</h2>
+            <div class="card">
+                <p>Ingresa las coordenadas de dos puntos (P1 y P2).</p>
+
+                <div class="input-group">
+                    <input type="number" id="x1" placeholder="x1">
+                    <input type="number" id="y1" placeholder="y1">
+                </div>
+                <div class="input-group">
+                    <input type="number" id="x2" placeholder="x2">
+                    <input type="number" id="y2" placeholder="y2">
+                </div>
+
+                <button type="button" class="btn btn-primary" onclick="calcularPendiente('x1', 'y1', 'x2', 'y2', 'resultado3')">Calcular Pendiente</button>
+                
+                <p class="resultado" id="resultado3"></p>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

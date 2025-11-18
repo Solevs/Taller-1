@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 2 - Empleados</title>
+    <link rel="stylesheet" href="css/styles.css">
+     <script src="js/script.js"></script>
+</head>
+<body>
+    <nav>
+        <h1>Taller 1 JS</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema1.html">1. Parque</a></li>
+            <li><a href="problema2.html" class="active">2. Empleados</a></li> <li><a href="problema3.html">3. Pendiente</a></li>
+            <li><a href="problema4.html">4. Clima</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>2. Categoría de Empleados</h2>
+            <div class="card">
+                <p>Introduce el código de 3 cifras del empleado para determinar su rango.</p>
+                
+                        <label for="codigoInput">Código de empleado:</label>
+                        <input type="number" id="codigoInput" placeholder="Ej: 246">
+                        
+                        <button type="button" class="btn btn-primary" onclick="calcularCategoria('codigoInput', 'resultado2')">Ver Categoría</button>
+                        
+                        <p class="resultado" id="resultado2"></p>
+            </div>
+        </section>
+    </main>
+
+
+</body>
+</html>

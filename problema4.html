@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 4 - Clima</title>
+   <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <nav>
+        <h1>Taller 1 JS</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema1.html">1. Parque</a></li>
+            <li><a href="problema2.html">2. Empleados</a></li>
+            <li><a href="problema3.html">3. Pendiente</a></li>
+            <li><a href="problema4.html" class="active">4. Clima</a></li> </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>4. Detector de Clima</h2>
+            <div class="card">
+                <p>Ingresa los datos ambientales actuales.</p>
+
+                <label for="tempInput">Temperatura (°C):</label>
+                <input type="number" id="tempInput" placeholder="Ej: 28">
+                
+                <label for="humInput" style="margin-top: 10px; display:block;">Humedad (%):</label>
+                <input type="number" id="humInput" placeholder="Ej: 65">
+                
+                <button type="button" class="btn btn-primary" onclick="calcularClima('tempInput', 'humInput', 'resultado4')">Detectar Clima</button>
+                
+                <p class="resultado" id="resultado4"></p>
+            </div>
+        </section>
+    </main>
+
+    
+</body>
+</html>
